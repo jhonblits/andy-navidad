@@ -347,7 +347,7 @@ function borra(e){const r=ra.getBoundingClientRect(),x=e.clientX-r.x,y=e.clientY
 ra.onpointerdown=e=>{ult=null;ra.setPointerCapture(e.pointerId);borra(e)};ra.onpointermove=e=>{if(e.buttons&&ult)borra(e)};
 ra.onpointerup=()=>{ult=null;const d=rx.getImageData(0,0,ra.width,ra.height).data;let v=0,t=0;for(let i=3;i<d.length;i+=160){t++;if(!d[i])v++}if(v/t>.42)revela()};
 $('#sinraspar').onclick=revela;
-$('#menu').onsubmit=e=>{e.preventDefault();const m=new FormData(e.target).get('m');open('https://wa.me/?text='+encodeURIComponent('Misho, vengo a canjear mi vale por una cena romántica 💕 Quiero '+m+'. ¿Qué día?'),'_blank','noopener')};
+$('#menu').onsubmit=e=>{e.preventDefault();const m=new FormData(e.target).get('m');open('https://wa.me/51923629026?text='+encodeURIComponent('Misho, vengo a canjear mi vale por una cena romántica 💕 Quiero '+m+'. ¿Qué día?'),'_blank','noopener')};
 /* año nuevo en Perú */
 const fin=Date.parse('2027-01-01T00:00:00-05:00');function cuenta(){let s=Math.max(0,Math.floor((fin-Date.now())/1000));if(!s){$('#cuenta').innerHTML='<b>¡Feliz 2027, Andy!</b>';return}$('#cuenta').innerHTML=[[86400,'días'],[3600,'horas'],[60,'min'],[1,'seg']].map(([k,l])=>{const v=Math.floor(s/k);s%=k;return`<div><b>${String(v).padStart(2,'0')}</b><span>${l}</span></div>`}).join('')}
 cuenta();setInterval(cuenta,1000);
